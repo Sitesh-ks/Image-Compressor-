@@ -8,12 +8,6 @@ Just clean compression.
 
 ---
 
-## 🚀 Live Demo
-
-👉 https://image-compressor-zeta-drab.vercel.app/
-
----
-
 ## ✨ Features
 
 - Compress images to **WebP / JPG / PNG**
@@ -57,4 +51,4 @@ No images are uploaded to a server.
 
 ---
 
-Built by **@berkindev** as part of **30 Days – 30 Web Apps**.
+Built by **@sks** .
